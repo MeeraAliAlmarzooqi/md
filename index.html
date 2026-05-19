@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="body">
+        <h1>Movies</h1>
+
+        <div class="header head">
+            <div class="left-h">
+                <input type="text" id="search" placeholder="search">
+                <div class="fillter">
+                    <select name="pets" id="gener-filter">
+                        <option value=""> All Genres</option>
+                        <option value="drama">Drama</option>
+                        <option value="thriller">Thriller</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="animation">Animation</option>
+                        <option value="document">Documentary</option>
+                    </select>
+                </div>
+            </div>
+            <div class="right-h">
+                <button id="add">add</button>
+
+                <dialog id="add-dialog">
+                    <div class="form-field">
+                        <label for="title-input">Title</label>
+                        <input type="text" id="title-input" placeholder="Avengers" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="genre-input">Genre</label>
+                        <!-- <input type="text" id="title-input" placeholder="Avengers"> -->
+                        <select name="" id="genre-input" required>
+                            <option value="">Select Genres</option>
+                            <option value="drama">Drama</option>
+                            <option value="thriller">Thriller</option>
+                            <option value="comedy">Comedy</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="animation">Animation</option>
+                            <option value="document">Documentary</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="director-input">Director</label>
+                        <input type="text" id="director-input" placeholder="Smith">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="runtime-input">Runtime</label>
+                        <input type="number" id="runtime-input" placeholder="60">
+                    </div>
+
+
+                    <div class="form-field">
+                        <label for="releaseyear-input">Release Year</label>
+                        <input type="number" id="releaseyear-input" placeholder="1945">
+                    </div>
+
+
+                    <div class="form-field form-action">
+                        <button id="cancel-form">Cancel</button>
+                        <button id="create-form">Create</button>
+                    </div>
+                </dialog>
+            </div>
+
+        </div>
+
+
+        <table class="table">
+            <caption>
+                Front-end web developer course 2021
+            </caption>
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Director</th>
+                    <th scope="col"> Year</th>
+                    <th scope="col">Runtime</th>
+                    <th scope="col">Featured</th>
+                    <th scope="col">Actions</th>
+
+                </tr>
+            </thead>
+            <tbody id="t-body">
+
+
+            </tbody>
+
+            <!-- <tfoot>
+    <tr>
+      <th scope="row" colspan="2">Average age</th>
+      <td>33</td>
+    </tr>
+  </tfoot> -->
+        </table>
+    </div>
+
+    <div class="pagination-container">
+        <button id="prev">prev</button>
+        <div id="page-number">1</div>
+        <button id="next">next</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
